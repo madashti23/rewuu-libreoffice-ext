@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest:manifest xmlns:manifest="http://openoffice.org/2001/manifest">
+
+  <!-- Python script directory exposed to the Scripting Framework -->
+  <manifest:file-entry manifest:media-type="application/vnd.sun.star.framework-script"
+                       manifest:full-path="python/"/>
+
+  <!-- Menu configuration -->
+  <manifest:file-entry manifest:media-type="application/vnd.sun.star.configuration-data"
+                       manifest:full-path="Addons.xcu"/>
+
+  <!-- Icon used in the extension manager -->
+  <manifest:file-entry manifest:media-type="image/png"
+                       manifest:full-path="icon.png"/>
+
+</manifest:manifest>

@@ -1,0 +1,15 @@
+Rewuu Feedback Forms for LibreOffice Writer.
+
+Rewuu is AI customer feedback software. This small extension adds a
+"Rewuu" menu to LibreOffice Writer with two commands:
+
+  * Insert Rewuu feedback form link - adds a clear "Rewuu Feedback Forms"
+    line and a clickable link to a Rewuu feedback form at the end of the
+    current document.
+  * Open Rewuu Feedback Forms - opens https://rewuu.com in your browser.
+
+Use it to share a Rewuu feedback form with readers of a document, report
+or proposal.
+
+Homepage: https://rewuu.com
+License: MIT
